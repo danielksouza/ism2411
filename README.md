@@ -15,6 +15,8 @@ Each folder corresponds to one module.
 
 - `week07/` — Functions: calculate_tax, apply_discount, final_price
 
+- `week10/` — Lists: inventory manager, slicing, list methods
+
 ## How to Run
 
 Each script is standalone. Open a terminal and run:
